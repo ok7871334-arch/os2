@@ -13,7 +13,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "printing file"
+      - name: "printing file befor"
         run: ls
+      - users: actions/checkout@v3  
+
       
+      - name: "printing file befor"
+        run: ls
 
