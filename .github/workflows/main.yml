@@ -16,6 +16,6 @@ jobs:
       - name: "printing path"
         run: pwd
       - name: "printing name"
-        run :echo omar
+        run: echo omar
 
 
