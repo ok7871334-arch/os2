@@ -15,9 +15,9 @@ jobs:
     steps:
       - name: "printing file befor"
         run: ls
-      - users: actions/checkout@v3  
+      - uses: actions/checkout@v3  
 
-      
+
       - name: "printing file befor"
         run: ls
 
