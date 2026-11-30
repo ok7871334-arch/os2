@@ -13,9 +13,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "printing path"
-        run: pwd
-      - name: "printing name"
-        run: echo omar
-
+      - name: "printing file"
+        run: ls
+      
 
