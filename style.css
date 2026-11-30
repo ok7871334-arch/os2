@@ -1,0 +1,19 @@
+.img-box{
+   
+    overflow: hidden;
+
+}
+img{
+     height: 450px;
+}
+img:hover {
+  transform: scale(1.08); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); 
+}
+.container {
+    margin-top: 200px;
+    margin-bottom: 50px;
+}
+.content{
+    margin-top: 200px;
+}
