@@ -13,11 +13,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "printing file befor"
-        run: ls
+
       - uses: actions/checkout@v3  
+      - name: "docker login"
+        run: docker login --username ${{ secrets.DOCKERR_USERNAME}} --password ${{ secrets.DOCKERR_TOKEN}}
 
 
-      - name: "printing file after"
-        run: ls
-
+      
